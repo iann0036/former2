@@ -540,7 +540,7 @@ async function updateDatatableManagementAndGovernanceSystemsManager() {
                     AssociationVersion: association.AssociationVersion
                 }, true).then((data) => {
                     $('#section-managementandgovernance-systemsmanager-associations-datatable').deferredBootstrapTable('append', [{
-                        f2id: data.AssociationDescription.Name,
+                        f2id: association.AssociationId,
                         f2type: 'ssm.association',
                         f2data: data.AssociationDescription,
                         f2region: region,
